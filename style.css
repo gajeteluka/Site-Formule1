@@ -1,0 +1,119 @@
+body{
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 0;
+background-color: #f5f5f5;
+}
+.navbar{
+padding: 10px 0;
+}
+.navbar ul{
+list-style: none;
+margin: 0;
+padding: 0;
+display: flex;
+align-items: center;
+justify-content: space-between; 
+}
+.navbar li{
+margin: 0 20px; 
+}
+.navbar a{
+color: black; 
+text-decoration: none; 
+font-weight: bold;
+font-size: 20px;
+}
+.navbar a:hover{
+color: #c60000; 
+text-decoration: underline;
+}
+h1, h2, h3, h5 {
+color: #cc0000;
+margin-top: 40px;
+text-align: center; 
+}
+p{
+font-family: Verdana;
+color: black;
+margin: 20px;
+padding: 10px;
+font-size: 20px;
+}
+ol, ul{
+margin: 20px auto;
+padding-left: 40px;
+}
+li{
+margin-bottom: 10px;
+}
+a{
+color: black;
+text-decoration: none;
+}
+a:hover{
+text-decoration: underline;
+color: #cc0000;
+}
+img{
+width: auto; 
+max-width: 600px; 
+height: 400px; 
+display: block; 
+margin: 20px auto; 
+border-radius: 8px; 
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.titre{
+text-align: center;
+margin-top: 40px;
+color: #cc0000;
+}
+.table{
+border-collapse: collapse; 
+width: 50%;
+margin: 20px auto; 
+background-color: white; 
+}
+.table td, .table th{
+border: 1px solid black;
+padding: 10px;
+text-align: center;
+}
+.table thead{
+background-color: lightgray;
+}
+.page1{
+text-align: center;
+font-size: 40px;
+color: black;
+background-color: #c60000;
+margin-top: 30px;
+padding-top: 20px;
+height: 70px;
+}
+#logo-fia{
+width: 100px;
+height: auto; 
+}
+#logo-F1{
+text-align: right;
+width: 100px;
+height: auto; 
+margin-right: 30px;
+}
+#classement-pilote{
+text-align: center;
+font-size: 10px;
+}
+#classement-constructeur{
+text-align: center;
+font-size: 10px;
+}
+#circuit{
+margin: 30px;
+}
+
+
+

@@ -1,0 +1,68 @@
+/* Pour tout le site */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  line-height: 1.6;
+}
+
+/* En-tête avec les logos */
+#logo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #222;
+  padding: 10px 20px;
+}
+
+.logo-fia, .logo-F1 {
+  width: 80px;
+  height: auto;
+}
+
+/* Titre principal */
+.page1 {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 36px;
+  color: #c60000; /* rouge formule 1 */
+}
+
+/* Paragraphes */
+p {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 10px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0px 0px 5px rgba(0,0,0,0.1);
+}
+
+/* Sous-titres */
+h3, h4 {
+  text-align: center;
+  margin-top: 40px;
+  color: #333;
+}
+
+/* Listes ordonnées et non ordonnées */
+ol, ul {
+  max-width: 700px;
+  margin: 20px auto;
+  padding-left: 40px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+/* Liens */
+a {
+  color: #c60000;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
